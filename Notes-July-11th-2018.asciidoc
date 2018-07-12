@@ -1,9 +1,15 @@
 Component Properties:Screen, buttons, text labels, text boxes for user input, images, etc. It can be a way for the user to interact but also has multiple uses not seen by the user.  The component values is determined by values in property memory cells. 
+
 Changing Properties: Modification of properties for multiple uses of customization like the width by changing values. Property values can be changed  but the initial value will stay the same in the designer mode. The designer does not display dynamic values of the app as it runs. Incrimination of property values can be created to slowly increase or decrease values.
+
 Component Properties: A property is part of a component while a variable is a memory cell not associated with a particular component. 
+
 Variables: holds information and controls memory. Defining new variables determines what values it holds and can be implemented to other functions. Also known as a named memory cell and are named by a single word/phrase.
+
 Canvas:2 dimensional rectangular grid that uses the x and y grid to define locations on a horizontal or vertical plane. The x and y properties determine location of sprites and other images or ui.
+
 Event Parameter vs Function Parameters: Event Parameters are pre set information that can be used for certain events while function parameters are set information, parameters for the function.
+
 Event Triggers: Events that happened when a certain action is performed and responds to that action. Multiple functions can be triggered due to the interaction of the event. 
 
 
