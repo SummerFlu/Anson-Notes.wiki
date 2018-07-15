@@ -1,0 +1,3 @@
+Swift Programing uses xcode
+Graphical Assets: Backgrounds/ images that can be modified by properties and be altered. Different assets can be used for images that interact with the user and the interface.
+Size Classes: A grouping for different devices to best create an experience based on the screen size
