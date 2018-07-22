@@ -5,5 +5,6 @@ Function: Set of instructions given a name and is similar to variables
 Instructions of values are a set that can be given by others
 Information hiding: 
 Scope: variables within a view
-Class: Its a description of an object that defines its properties. The methods descibe its state and the variables and the constants of it
+Class: Its a description of an object that defines its properties. The methods describe its state and the variables and the constants of it. The class can be extended to add on properties and methods to make a new class. The UIKit is an example of a class provided to expand and we can provide event handlers to expand on the pre existing ideas. 
+= and == differentiate because = changes the value of a variable while == compares the constant value
  
