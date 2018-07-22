@@ -1,0 +1,9 @@
+Variable: Values are set in place 
+Variable types: numerical values and certain values are restricted due to the box
+Ascii: American Standard Code for Information Interchange 
+Function: Set of instructions given a name and is similar to variables 
+Instructions of values are a set that can be given by others
+Information hiding: 
+Scope: variables within a view
+Class: Its a description of an object that defines its properties. The methods descibe its state and the variables and the constants of it
+ 
