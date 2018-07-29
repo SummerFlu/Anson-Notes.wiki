@@ -13,5 +13,10 @@ Two parts of an attribute= the name of the attribute (id) and the value
 Paragraph(<p>) contain a block of plain texts 
 span(<span>) contains short pieces of text used to separate small pieces of content on the same line as other content
 To emphasize text the use of (<em>)(italicize), the highlight text(bold)(<strong>)
+automation- to create a way for users to obtain information in a simplified manner
+Html rendered in different ways based on notation
+Any html file making would require text editors
+
+
 
  
