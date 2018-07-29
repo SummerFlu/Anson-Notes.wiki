@@ -1,0 +1,17 @@
+The commands for random number generation based on the number of cards
+Web Development: HTML was invented in 1989 by Tim Berners-Lee
+Created WWW and HTML to reduce the amount of communication between others
+HTML element- unit of content in an HTML document
+HTML Tag- the element name surrounded by an opening and closing bracket (<, >)
+Content- Information contained between the opening and closing tags of an HTML element
+Body holds the information(<body>, </body>)
+6 types of heading with each a different size (<h1>, <h2>)
+Structured based on elements
+Div elements divide other elements to organize 
+Attributes is content added to an element that provides information and changes styles
+Two parts of an attribute= the name of the attribute (id) and the value
+Paragraph(<p>) contain a block of plain texts 
+span(<span>) contains short pieces of text used to separate small pieces of content on the same line as other content
+To emphasize text the use of (<em>)(italicize), the highlight text(bold)(<strong>)
+
+ 
