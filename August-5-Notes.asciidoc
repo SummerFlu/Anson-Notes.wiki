@@ -1,0 +1,13 @@
+Html text wraps around pictures
+Forms collect information
+Event Handlers control access to information and creates outputs
+JavaScript:
+Typeless language
+Will guess data type
+Data types will be assumed as strings
+Developer tools in chrome allow access to the sites data
+Most used language
+Js files can be implemented as code
+IOT connects devices
+Spaces in HTML only respect 1 space and ignores other spaces 
+The position of HTML is based on the images and will be based on the location of images or other texts
