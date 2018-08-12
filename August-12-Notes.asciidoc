@@ -1,0 +1,11 @@
+HTML tags are converted into tokens
+Characters are converted into tokens (tokenization)
+A tree structure that captures the content and properties of the HTML and all the relationships between the nodes
+DOM(Document Object Model)- tree like structure that represents the HTML document
+DOM is not part of the Javascript Language and is constructed from the browser
+DOM is standardized by the W3C: Core Specification, Event Specification, Style Specification, Validation Specification, Load and Save Specification
+.getElementById() is how to select a Dom element
+.getElementsByClassName() and .getElementsByTagName() to how to return multiple elements
+both elements use the document object and both returns multiple items and the is not an array
+Node interface and Element interface each consist of properties which derives from the previous interface
+.querySelector() Returns A Single Element
